@@ -67,6 +67,12 @@
   --fb-clay: #A45F4C;
   --fb-mist: #C8D1D9;
   --fb-sky: #9CC3EA;
+  /* Páttio (Ainda não existe) */
+  --pt-pinho: #10291E;
+  --pt-oliveira: #2F5A3F;
+  --pt-salvia: #B7C4A4;
+  --pt-cal: #F0F1E8;
+  --pt-lavanda: #A68FD6;
 
   --mono: "Space Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   --sans: "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -326,11 +332,49 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .foot img { height: 18px; width: auto; }
 .foot .links { display: flex; flex-wrap: wrap; gap: 8px 28px; }
 
+/* ---------- Páttio · série Ainda não existe ----------
+   Como no caso Ferragudo Bay, as secções do Páttio usam só a paleta do
+   projeto e não levam o laranja da Base 1. */
+.band-pinho { background: var(--pt-pinho); color: var(--pt-cal); }
+.band-oliveira { background: var(--pt-oliveira); color: var(--pt-cal); }
+.band-salvia { background: var(--pt-salvia); color: var(--pt-pinho); }
+.band-cal { background: var(--pt-cal); color: var(--pt-pinho); }
+.band-pinho .sec-head, .band-oliveira .sec-head { border-color: var(--pt-cal); }
+.band-pinho .sec-head .label, .band-pinho .sec-head .num,
+.band-oliveira .sec-head .label, .band-oliveira .sec-head .num { color: var(--pt-cal); }
+.band-cal .sec-head, .band-salvia .sec-head { border-color: var(--pt-pinho); }
+.band-cal .sec-head .label, .band-salvia .sec-head .label { color: var(--pt-pinho); }
+.band-cal .sec-head .num, .band-salvia .sec-head .num { color: var(--pt-oliveira); }
+.band-pinho .body, .band-oliveira .body { color: var(--pt-cal); }
+.lavanda { color: var(--pt-lavanda); }
+.pt-topbar a { color: var(--paper); }
+.pt-open .mark img { max-width: 150px; }
+.pt-rule { border-color: currentColor !important; }
+.band-salvia .ba-item, .band-cal .ba-item, .band-salvia .recs div, .band-cal .recs div,
+.band-cal .concept .note, .band-cal .case-meta, .band-salvia .case-meta { border-color: var(--pt-pinho); }
+.band-oliveira .recs div { border-color: var(--pt-cal); }
+.pt-logo { display: flex; flex-direction: column; gap: clamp(24px, 3vw, 40px); }
+.pt-logo .crest { width: clamp(72px, 8vw, 110px); }
+.pt-logo .word { width: 100%; max-width: 380px; }
+.swatches { display: grid; grid-template-columns: 30fr 22fr 18fr 22fr 8fr; min-height: 160px; border: 1px solid var(--pt-pinho); }
+.swatches div { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding: 14px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; min-width: 0; overflow-wrap: anywhere; }
+.pieces .r45 img { aspect-ratio: 4 / 5; }
+.teaser { align-items: stretch; }
+.teaser .pic { flex: 1.2 1 420px; display: block; }
+.teaser .pic img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 60%; }
+.teaser .text { flex: 1 1 380px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
+.teaser .text .word { width: 100%; max-width: 300px; }
+.teaser .go { align-self: flex-start; color: var(--pt-cal); text-decoration: none; border: 1px solid var(--pt-cal); padding: 14px 20px; }
+.teaser .go:hover { background: var(--pt-cal); color: var(--pt-pinho); }
+.band-pinho .invite-links a { color: var(--pt-cal); text-decoration-color: var(--pt-lavanda); }
+
 /* ---------- breakpoints ---------- */
 @media (max-width: 1100px) {
   .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
+  .swatches { grid-template-columns: minmax(0, 1fr); }
+  .swatches div { min-height: 64px; }
   .pieces { grid-template-columns: minmax(0, 1fr); }
   .scope { grid-template-columns: minmax(0, 1fr); }
   .hero-aside { flex-basis: 100%; }
