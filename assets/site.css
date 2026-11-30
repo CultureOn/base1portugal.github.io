@@ -353,9 +353,12 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .band-salvia .ba-item, .band-cal .ba-item, .band-salvia .recs div, .band-cal .recs div,
 .band-cal .concept .note, .band-cal .case-meta, .band-salvia .case-meta { border-color: var(--pt-pinho); }
 .band-oliveira .recs div { border-color: var(--pt-cal); }
-.pt-logo { display: flex; flex-direction: column; gap: clamp(24px, 3vw, 40px); }
-.pt-logo .crest { width: clamp(72px, 8vw, 110px); }
-.pt-logo .word { width: 100%; max-width: 380px; }
+/* Assinatura horizontal do Páttio: brasão e logótipo lado a lado, centrados na mesma linha. */
+.concept .logo.pt-logo { max-width: 440px; display: flex; align-items: center; gap: clamp(14px, 1.6vw, 22px); }
+.pt-logo .crest { flex: 0 0 auto; width: clamp(56px, 6vw, 84px); }
+.pt-logo .word { flex: 1 1 auto; min-width: 0; width: clamp(180px, 22vw, 300px); }
+.concept .line, .before-after h3, .built-head h3 { text-wrap: balance; }
+:is(.band-pinho, .band-oliveira, .band-salvia, .band-cal) :is(p, .recs div, figcaption) { text-wrap: pretty; }
 .swatches { display: grid; grid-template-columns: 30fr 22fr 18fr 22fr 8fr; min-height: 160px; border: 1px solid var(--pt-pinho); }
 .swatches div { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding: 14px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; min-width: 0; overflow-wrap: anywhere; }
 .pieces .r45 img { aspect-ratio: 4 / 5; }
