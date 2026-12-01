@@ -360,6 +360,10 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .concept .line, .before-after h3, .built-head h3 { text-wrap: balance; }
 :is(.band-pinho, .band-oliveira, .band-salvia, .band-cal) :is(p, .recs div, figcaption) { text-wrap: pretty; }
 
+/* Grupos de palavras que não se separam nos títulos (quebras por sentido). */
+.nb { white-space: nowrap; }
+@media (max-width: 359px) { .nb.soft { white-space: normal; } }
+
 /* Série Ainda não existe: moldura da Base 1 (preto e laranja) à volta de cada exercício. */
 .serie .kicker { color: var(--orange); border-top: 1px solid var(--orange); padding-top: 18px; }
 .serie .t-xl { text-wrap: balance; }
