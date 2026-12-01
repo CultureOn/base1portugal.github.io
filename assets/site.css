@@ -359,6 +359,16 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .pt-logo .word { flex: 1 1 auto; min-width: 0; width: clamp(180px, 22vw, 300px); }
 .concept .line, .before-after h3, .built-head h3 { text-wrap: balance; }
 :is(.band-pinho, .band-oliveira, .band-salvia, .band-cal) :is(p, .recs div, figcaption) { text-wrap: pretty; }
+
+/* Série Ainda não existe: moldura da Base 1 (preto e laranja) à volta de cada exercício. */
+.serie .kicker { color: var(--orange); border-top: 1px solid var(--orange); padding-top: 18px; }
+.serie .t-xl { text-wrap: balance; }
+.serie .lead { max-width: 52ch; font-size: clamp(18px, 1.7vw, 22px); line-height: 1.5; color: var(--paper); text-wrap: pretty; }
+.serie-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.serie-steps span { border-top: 1px solid var(--night-muted); padding-top: 14px; color: var(--night-text); }
+.serie-steps b { display: block; color: var(--orange); font-weight: 400; margin-bottom: 6px; }
+.teaser .pic img { height: 100%; min-height: 300px; }
+.teaser .text.pt-card { background: var(--pt-pinho); color: var(--pt-cal); padding: clamp(24px, 3vw, 40px); }
 .swatches { display: grid; grid-template-columns: 30fr 22fr 18fr 22fr 8fr; min-height: 160px; border: 1px solid var(--pt-pinho); }
 .swatches div { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding: 14px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; min-width: 0; overflow-wrap: anywhere; }
 .pieces .r45 img { aspect-ratio: 4 / 5; }
@@ -376,6 +386,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
+  .serie-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .swatches { grid-template-columns: minmax(0, 1fr); }
   .swatches div { min-height: 64px; }
   .pieces { grid-template-columns: minmax(0, 1fr); }
